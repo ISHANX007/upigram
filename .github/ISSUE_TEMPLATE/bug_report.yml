@@ -1,0 +1,27 @@
+name: Bug report
+description: Something does not work as described
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Thanks for the report! Never paste bot tokens, mail passwords, real payment mails, real UPI IDs or UTRs here.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you do, what did you expect, and what happened instead?
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: Activity log or error
+      description: From Admin > Activity log (remove personal data first).
+      render: text
+  - type: input
+    id: version
+    attributes:
+      label: Upigram version, PHP version, hosting
+      placeholder: 1.0.0, PHP 8.1, cPanel shared hosting
+    validations:
+      required: true

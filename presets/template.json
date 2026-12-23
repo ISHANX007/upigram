@@ -1,0 +1,12 @@
+{
+    "name": "Your app or bank name",
+    "description": "Which mail this reads, for example: \"Payment received\" mail from XYZ Bank for UPI credits.",
+    "verified": false,
+    "allowed_senders": "alerts.example-bank.com",
+    "trusted_authserv": "mx.google.com",
+    "regex_must": "/payment\\s+received/i",
+    "regex_amount": "/(?:\\x{20B9}|Rs\\.?|INR)\\s*([0-9][0-9,]*(?:\\.[0-9]{1,2})?)/iu",
+    "regex_utr": "/\\b(?:UTR|UPI\\s*Ref(?:erence)?\\s*No)\\.?\\s*[:\\-]?\\s*([0-9]{12})\\b/i",
+    "regex_payer": "/\\bfrom\\s+([a-z0-9._\\-]+@[a-z0-9.\\-]+)/i",
+    "regex_txn": ""
+}

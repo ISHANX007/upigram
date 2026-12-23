@@ -1,0 +1,15 @@
+# your install (never commit these)
+app/config.php
+app/config.php.tmp
+data/*
+!data/.htaccess
+!data/index.php
+*.sqlite
+*.sqlite3
+*.sqlite-wal
+*.sqlite-shm
+.env
+# editors / OS
+.idea/
+.vscode/
+.DS_Store

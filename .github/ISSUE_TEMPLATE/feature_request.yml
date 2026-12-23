@@ -1,0 +1,11 @@
+name: Feature request
+description: Suggest an idea
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like Upigram to do?
+      description: Tell us the problem first, then your idea.
+    validations:
+      required: true

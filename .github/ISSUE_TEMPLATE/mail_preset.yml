@@ -1,0 +1,29 @@
+name: Mail preset request
+description: Ask for support for another UPI app or bank
+labels: [preset]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please use **made-up** values only. Replace your name, UPI IDs, amounts, UTR and account numbers before pasting.
+  - type: input
+    id: app
+    attributes:
+      label: UPI app or bank
+      placeholder: XYZ Bank, ABC Pay
+    validations:
+      required: true
+  - type: input
+    id: sender
+    attributes:
+      label: Sender address domain
+      description: Only the part after @ in the From line, for example alerts.xyzbank.com
+    validations:
+      required: true
+  - type: textarea
+    id: sample
+    attributes:
+      label: Mail text (with made-up values)
+      render: text
+    validations:
+      required: true

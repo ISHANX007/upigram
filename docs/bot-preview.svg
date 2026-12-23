@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="720" viewBox="0 0 420 720" font-family="-apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#dfe9d4"/><stop offset="1" stop-color="#c9dbb8"/></linearGradient>
+  </defs>
+  <rect width="420" height="720" rx="28" fill="url(#bg)"/>
+  <rect width="420" height="64" rx="28" fill="#517da2"/><rect y="36" width="420" height="28" fill="#517da2"/>
+  <circle cx="40" cy="32" r="18" fill="#4f46e5"/><text x="40" y="38" text-anchor="middle" font-size="16" fill="#fff" font-weight="700">₹</text>
+  <text x="68" y="28" font-size="16" fill="#fff" font-weight="600">Demo Shop Bot</text><text x="68" y="47" font-size="12" fill="#dbe7f3">bot</text>
+
+  <rect x="300" y="82" width="104" height="34" rx="14" fill="#effdde"/><text x="316" y="104" font-size="14" fill="#1f2d1a">/start pay_799</text>
+
+  <rect x="16" y="130" width="292" height="372" rx="14" fill="#fff"/>
+  <rect x="28" y="142" width="268" height="268" rx="8" fill="#f3f4f6"/>
+  <g fill="#111">
+    <rect x="50" y="164" width="60" height="60"/><rect x="58" y="172" width="44" height="44" fill="#f3f4f6"/><rect x="66" y="180" width="28" height="28"/>
+    <rect x="214" y="164" width="60" height="60"/><rect x="222" y="172" width="44" height="44" fill="#f3f4f6"/><rect x="230" y="180" width="28" height="28"/>
+    <rect x="50" y="328" width="60" height="60"/><rect x="58" y="336" width="44" height="44" fill="#f3f4f6"/><rect x="66" y="344" width="28" height="28"/>
+    <rect x="124" y="166" width="12" height="12"/><rect x="148" y="166" width="24" height="12"/><rect x="184" y="178" width="12" height="24"/><rect x="124" y="196" width="36" height="12"/>
+    <rect x="130" y="236" width="12" height="36"/><rect x="154" y="230" width="48" height="12"/><rect x="214" y="242" width="24" height="12"/><rect x="250" y="236" width="24" height="24"/>
+    <rect x="58" y="248" width="24" height="12"/><rect x="94" y="260" width="12" height="36"/><rect x="166" y="266" width="24" height="24"/><rect x="202" y="284" width="36" height="12"/>
+    <rect x="124" y="308" width="12" height="24"/><rect x="148" y="320" width="36" height="12"/><rect x="196" y="332" width="12" height="36"/><rect x="226" y="320" width="48" height="12"/>
+    <rect x="130" y="356" width="24" height="24"/><rect x="226" y="350" width="12" height="36"/><rect x="250" y="368" width="24" height="12"/><rect x="58" y="290" width="12" height="12"/>
+  </g>
+  <text x="28" y="434" font-size="15" fill="#111" font-weight="700">Pay ₹799.37</text>
+  <text x="28" y="456" font-size="13" fill="#444">Pay this exact amount, paise included.</text>
+  <text x="28" y="476" font-size="13" fill="#444">Then tap I have paid. Valid for 15 min.</text>
+  <rect x="16" y="508" width="292" height="36" rx="10" fill="#22c55e"/><text x="162" y="531" text-anchor="middle" font-size="14" fill="#fff" font-weight="600">✅ I have paid</text>
+  <rect x="16" y="548" width="144" height="34" rx="10" fill="#3b82f6"/><text x="88" y="570" text-anchor="middle" font-size="13" fill="#fff">📤 Share</text>
+  <rect x="164" y="548" width="144" height="34" rx="10" fill="#e5e7eb"/><text x="236" y="570" text-anchor="middle" font-size="13" fill="#111">🧾 Send UTR</text>
+
+  <rect x="16" y="598" width="292" height="96" rx="14" fill="#fff"/>
+  <text x="30" y="626" font-size="15" fill="#15803d" font-weight="700">🎉 Payment verified</text>
+  <text x="30" y="650" font-size="13" fill="#333">₹799.37 added to your wallet</text>
+  <text x="30" y="672" font-size="13" fill="#666">from friend@okaxis · no UTR needed</text>
+</svg>

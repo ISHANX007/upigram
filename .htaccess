@@ -1,0 +1,21 @@
+# Upigram - keep private folders off the web
+Options -Indexes
+DirectoryIndex index.php
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteRule ^(app|vendor|data|presets|tests|docs)(/|$) - [F,L]
+  RewriteRule (^|/)\. - [F,L]
+  RewriteRule (^|/)_[^/]*\.php$ - [F,L]
+  RewriteRule \.(sqlite|sqlite3|db|lock|log|md|json|sh)$ - [F,L,NC]
+</IfModule>
+
+<FilesMatch "\.(sqlite|sqlite3|db|lock|log|md|json|sh)$">
+  <IfModule mod_authz_core.c>
+    Require all denied
+  </IfModule>
+  <IfModule !mod_authz_core.c>
+    Order allow,deny
+    Deny from all
+  </IfModule>
+</FilesMatch>

@@ -1,0 +1,12 @@
+{
+    "name": "FamApp (FamPay)",
+    "description": "FamApp mail \"You have successfully received ₹X from name@upi\". The patterns were tested with the real mail layout; check the sender domain of your own mail with Admin > Mails > Test a mail.",
+    "verified": false,
+    "allowed_senders": "famapp.in, fampay.in",
+    "trusted_authserv": "mx.google.com",
+    "regex_must": "/successfully\\s+received/i",
+    "regex_amount": "/received\\s*(?:\\x{20B9}|Rs\\.?|INR)\\s*([0-9][0-9,]*(?:\\.[0-9]{1,2})?)/iu",
+    "regex_utr": "/\\bUTR\\b\\s*(?:No\\.?|Number)?\\s*[:\\-]?\\s*([0-9]{12})\\b/i",
+    "regex_payer": "/\\bfrom\\s+([a-z0-9._\\-]+@[a-z0-9.\\-]+)/i",
+    "regex_txn": "/Transaction\\s*ID\\s*[:\\-]?\\s*([A-Z0-9]{6,40})/i"
+}

@@ -1,0 +1,24 @@
+name: Release ZIP
+
+on:
+  push:
+    tags: ['v*']
+
+permissions:
+  contents: write
+
+jobs:
+  zip:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build upigram.zip
+        run: |
+          mkdir -p dist/upigram
+          rsync -a --exclude '.git' --exclude '.github' --exclude 'tests' --exclude 'docs' --exclude 'dist' ./ dist/upigram/
+          cd dist && zip -qr upigram.zip upigram
+      - name: Publish release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "$GITHUB_REF_NAME" dist/upigram.zip --title "Upigram $GITHUB_REF_NAME" --notes "Download **upigram.zip** below, upload it to cPanel and extract. Setup steps: see the README. Changes: see CHANGELOG.md."
